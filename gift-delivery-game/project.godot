@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="GiftDeliveryGame"
-run/main_scene="uid://dhmua354qu42k"
+run/main_scene="uid://l2r0g20y00pm"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
